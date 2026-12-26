@@ -6,8 +6,8 @@
 <meta name="format-detection" content="telephone=no">
 <meta name="robots" content="index,follow">
 <title>トリイク｜外出や仕事帰りに、ついでに受け取り。</title>
-<meta name="description" content="駅・コンビニ・店舗にあるトリイクのスポットで、EC荷物を24時間いつでも受け取り。仕事帰りに「ついでに」受け取れて、再配達ゼロ・置き配リスクゼロ。受け取るたびポイントが貯まります。">
-<meta name="keywords" content="トリイク,EC荷物受け取り,荷物受取スポット,再配達,置き配,LINE,ポイント,駅,コンビニ">
+<meta name="description" content="商業施設やスーパーなどにあるトリイクのスポットで、EC荷物を受け取り。仕事帰りに「ついでに」受け取れて、再配達ゼロ・置き配リスクゼロ。受け取るたびポイントが貯まります。">
+<meta name="keywords" content="トリイク,EC荷物受け取り,荷物受取スポット,再配達,置き配,LINE,ポイント,商業施設,スーパー">
 <meta name="author" content="株式会社Every WiLL">
 <link rel="canonical" href="https://toriiku-jp.com/">
 <link rel="icon" type="image/webp" href="img/favicon.webp">
@@ -18,13 +18,13 @@
 <meta property="og:locale" content="ja_JP">
 <meta property="og:url" content="https://toriiku-jp.com/">
 <meta property="og:title" content="トリイク｜仕事帰りに、ついでに受け取り。">
-<meta property="og:description" content="駅・コンビニ・店舗のトリイクスポットで、EC荷物を24時間いつでも受け取り。再配達ゼロ・置き配リスクゼロ・受取でポイントも貯まる新しい荷物受取サービス。">
+<meta property="og:description" content="商業施設やスーパーなどにあるトリイクスポットで、EC荷物を受け取り。再配達ゼロ・置き配リスクゼロ・受取でポイントも貯まる新しい荷物受取サービス。">
 <meta property="og:image" content="https://toriiku-jp.com/img/favicon.webp">
 <meta property="og:image:alt" content="トリイク｜仕事帰りに、ついでに受け取り。">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="トリイク｜仕事帰りに、ついでに受け取り。">
-<meta name="twitter:description" content="駅・コンビニ・店舗のトリイクスポットで、EC荷物を24時間受け取り。再配達ゼロ・置き配リスクゼロ・受取でポイントも貯まる。">
+<meta name="twitter:description" content="商業施設やスーパーなどにあるトリイクスポットで、EC荷物を受け取り。再配達ゼロ・置き配リスクゼロ・受取でポイントも貯まる。">
 <meta name="twitter:image" content="https://toriiku-jp.com/img/favicon.webp">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -58,7 +58,7 @@
       "@id": "https://toriiku-jp.com/#website",
       "url": "https://toriiku-jp.com/",
       "name": "トリイク",
-      "description": "EC荷物を駅・コンビニ・店舗で24時間受け取れる新しい受取スポットサービス",
+      "description": "EC荷物を商業施設やスーパーなどで受け取れる新しい受取スポットサービス",
       "inLanguage": "ja-JP",
       "publisher": { "@id": "https://toriiku-jp.com/#organization" }
     },
@@ -70,7 +70,7 @@
       "provider": { "@id": "https://toriiku-jp.com/#organization" },
       "areaServed": { "@type": "Country", "name": "日本" },
       "audience": { "@type": "Audience", "audienceType": "一般消費者" },
-      "description": "駅・コンビニ・店舗にあるトリイクのスポットで、EC荷物を24時間いつでも受け取れるサービス。仕事帰りや外出ついでに受け取れて、再配達・置き配の不安がなく、受け取るたびにポイントが貯まります。",
+      "description": "商業施設やスーパーなどにあるトリイクのスポットで、EC荷物を受け取れるサービス。仕事帰りや外出ついでに受け取れて、再配達・置き配の不安がなく、受け取るたびにポイントが貯まります。",
       "url": "https://toriiku-jp.com/",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" }
     },
@@ -230,6 +230,17 @@
     .footer-oshirase{order:1;margin:0}
     .footer-oshirase a{font-size:13px}
   }
+</style>
+<style>
+  /* 設置場所の一例（種類を先に見せる） */
+  .spot-reis{max-width:820px;margin:0 auto 20px;display:grid;gap:12px;text-align:left}
+  .spot-rei{display:grid;grid-template-columns:116px 1fr;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 6px 20px rgba(0,0,0,0.07);color:inherit;text-decoration:none}
+  .spot-rei img{width:100%;height:100%;min-height:96px;object-fit:cover;display:block}
+  .spot-rei-body{display:flex;flex-direction:column;justify-content:center;gap:3px;padding:12px 14px}
+  .spot-rei-kind{font-size:12px;font-weight:700;color:#C24E00}
+  .spot-rei-name{font-size:15px;font-weight:700;line-height:1.45;color:var(--c-text)}
+  .spot-rei-loc{font-size:12px;color:#666}
+  @media (min-width:768px){.spot-reis{grid-template-columns:repeat(3,1fr);gap:18px}.spot-rei{grid-template-columns:1fr}.spot-rei img{height:150px}}
 </style>
 </head>
 <body>
@@ -701,21 +712,61 @@
   </section>
 
   <section class="spots" id="spots" aria-label="実施スポット">
-    <h2 class="spots-title"><span class="em">スポット</span>の一例</h2>
-    <a class="spot-card spot-card--link" href="https://maps.app.goo.gl/iD1dEwByung3DthY9" target="_blank" rel="noopener">
-      <div class="spot-card-image">
+    <h2 class="spots-title"><span class="em">設置場所</span>の一例</h2>
+    <div class="spot-reis">
+      <a class="spot-rei" href="https://maps.app.goo.gl/iD1dEwByung3DthY9" target="_blank" rel="noopener">
         <img src="img/eon.webp" alt="イオンモールむさし村山" width="1000" height="576" loading="lazy" decoding="async">
-        <span class="spot-card-badge">NEW OPEN</span>
+        <span class="spot-rei-body">
+          <span class="spot-rei-kind">ショッピングモール</span>
+          <span class="spot-rei-name">イオンモールむさし村山</span>
+          <span class="spot-rei-loc">東京都武蔵村山市</span>
+        </span>
+      </a>
+      <a class="spot-rei" href="https://share.google/G0R3XNnlVIDcRUw6P" target="_blank" rel="noopener">
+        <img src="img/tairaya.webp" alt="TAIRAYA武蔵境" width="1000" height="576" loading="lazy" decoding="async">
+        <span class="spot-rei-body">
+          <span class="spot-rei-kind">スーパー</span>
+          <span class="spot-rei-name">TAIRAYA武蔵境</span>
+          <span class="spot-rei-loc">東京都武蔵野市</span>
+        </span>
+      </a>
+      <a class="spot-rei" href="https://www.google.com/maps/place/Lagoon+KOZA%E3%83%88%E3%83%AA%E3%82%A4%E3%82%AF/data=!4m2!3m1!1s0x0:0x2a5ef753c907199f?sa=X&amp;ved=1t:2428&amp;hl=ja-JP&amp;ictx=111" target="_blank" rel="noopener">
+        <img src="img/lagoonkoza.webp" alt="Lagoon KOZA" width="1000" height="576" loading="lazy" decoding="async">
+        <span class="spot-rei-body">
+          <span class="spot-rei-kind">沖縄市の施設</span>
+          <span class="spot-rei-name">Lagoon KOZA</span>
+          <span class="spot-rei-loc">沖縄県沖縄市</span>
+        </span>
+      </a>
+      <div class="spot-rei">
+        <img src="img/spot-kudanshita.webp" alt="九段下駅前のトリイクスポット" width="1000" height="576" loading="lazy" decoding="async">
+        <span class="spot-rei-body">
+          <span class="spot-rei-kind">オフィスビル</span>
+          <span class="spot-rei-name">九段下駅前</span>
+          <span class="spot-rei-loc">東京都千代田区</span>
+        </span>
       </div>
-      <div class="spot-card-body">
-        <span class="spot-card-loc">東京都武蔵村山市</span>
-        <h3 class="spot-card-name">イオンモールむさし村山</h3>
-        <p class="spot-card-desc">お買い物のついでに立ち寄れる、商業施設内スポット。</p>
+      <div class="spot-rei">
+        <img src="img/spot-umeda.webp" alt="梅田駅前のトリイクスポット" width="1000" height="576" loading="lazy" decoding="async">
+        <span class="spot-rei-body">
+          <span class="spot-rei-kind">商業施設</span>
+          <span class="spot-rei-name">梅田駅前</span>
+          <span class="spot-rei-loc">大阪府大阪市</span>
+        </span>
       </div>
-    </a>
-    <a href="spot.html" class="spots-list-link"><span>スポット一覧を見る</span><span class="arrow" aria-hidden="true">→</span></a>
+      <div class="spot-rei">
+        <img src="img/spot-kitakyushu.webp" alt="北九州・小倉のトリイクスポット" width="694" height="400" loading="lazy" decoding="async">
+        <span class="spot-rei-body">
+          <span class="spot-rei-kind">賃貸物件の集まるエリア</span>
+          <span class="spot-rei-name">北九州・小倉</span>
+          <span class="spot-rei-loc">福岡県北九州市</span>
+        </span>
+      </div>
+    </div>
+    <a href="spot.html" class="spots-list-link"><span>利用できるスポットを見る</span><span class="arrow" aria-hidden="true">→</span></a>
     <p class="spots-home-note" style="margin-top:16px; text-align:center; font-size:13px; line-height:1.9; color:var(--c-text-mute);">
-      お近くにスポットがない方は<a href="home/" style="color:inherit; text-decoration:underline; text-underline-offset:3px;">自宅deトリイク</a>もご利用いただけます。
+      お近くにスポットがない方は<a href="home/" style="color:inherit; text-decoration:underline; text-underline-offset:3px;">自宅deトリイク</a><span style="display:inline-block;">もご利用いただけます。</span><br>
+      <a href="request.html" style="color:inherit; text-decoration:underline; text-underline-offset:3px;">スポットを置いてほしい場所を教えてください</a>
     </p>
   </section>
 
